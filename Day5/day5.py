@@ -1,10 +1,3 @@
-
-# ============================================================
-# DAY 5 - DREAM HOUSE PROPERTIES
-# MEMORY + RAG + CHROMADB + GROQ AI AGENT
-# ============================================================
-
-# 1. INSTALL LIBRARIES
 !pip install -q -U langchain langchain-groq langgraph chromadb sentence-transformers
 
 import os
